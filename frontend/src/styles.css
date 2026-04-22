@@ -1,0 +1,225 @@
+:root {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  color: #112031;
+  background:
+    radial-gradient(circle at top left, rgba(255, 193, 118, 0.45), transparent 35%),
+    linear-gradient(135deg, #f7f4ea 0%, #fefcf7 55%, #e9f4f1 100%);
+  line-height: 1.5;
+  font-weight: 400;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+}
+
+a {
+  color: #0d6b5f;
+  text-decoration: none;
+}
+
+button,
+input,
+select {
+  font: inherit;
+}
+
+input,
+select {
+  width: 100%;
+  padding: 0.85rem 1rem;
+  border: 1px solid #c9d7d3;
+  border-radius: 14px;
+  background: rgba(255, 255, 255, 0.9);
+}
+
+label {
+  display: block;
+  margin-bottom: 0.4rem;
+  font-size: 0.95rem;
+  font-weight: 600;
+}
+
+.auth-shell,
+.dashboard-shell {
+  width: min(1100px, calc(100% - 2rem));
+  margin: 0 auto;
+  padding: 2rem 0 3rem;
+}
+
+.auth-shell {
+  min-height: 100vh;
+  display: grid;
+  place-items: center;
+}
+
+.auth-card,
+.panel {
+  background: rgba(255, 255, 255, 0.88);
+  border: 1px solid rgba(17, 32, 49, 0.08);
+  border-radius: 24px;
+  box-shadow: 0 24px 80px rgba(17, 32, 49, 0.08);
+  backdrop-filter: blur(10px);
+}
+
+.auth-card {
+  width: min(460px, 100%);
+  padding: 2rem;
+}
+
+.auth-form,
+.form-grid {
+  display: grid;
+  gap: 1rem;
+}
+
+.eyebrow {
+  margin: 0 0 0.4rem;
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  font-size: 0.8rem;
+  color: #c56d1f;
+  font-weight: 700;
+}
+
+.subtitle {
+  margin: 0 0 1.5rem;
+  color: #50616f;
+}
+
+.switch-link {
+  margin: 1rem 0 0;
+}
+
+.primary-button,
+.secondary-button {
+  border: none;
+  border-radius: 14px;
+  padding: 0.9rem 1.2rem;
+  cursor: pointer;
+  font-weight: 700;
+}
+
+.primary-button {
+  background: #0d6b5f;
+  color: #fff;
+}
+
+.secondary-button {
+  background: #fff2de;
+  color: #a55d1d;
+}
+
+.hero {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+  margin-bottom: 1.5rem;
+}
+
+.hero h1,
+.auth-card h1 {
+  margin: 0 0 0.4rem;
+  font-size: clamp(2rem, 4vw, 3.2rem);
+  line-height: 1.05;
+}
+
+.stats-grid,
+.dashboard-grid {
+  display: grid;
+  gap: 1rem;
+  margin-bottom: 1rem;
+}
+
+.stats-grid {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+.dashboard-grid {
+  grid-template-columns: 2fr 1fr;
+  align-items: start;
+}
+
+.panel {
+  padding: 1.4rem;
+}
+
+.stat-card span {
+  display: block;
+  color: #50616f;
+  margin-bottom: 0.5rem;
+}
+
+.stat-card strong {
+  font-size: 1.8rem;
+}
+
+.list-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  margin-bottom: 1rem;
+}
+
+.list-header h3,
+.empty-state h3 {
+  margin: 0;
+}
+
+.expense-list {
+  display: grid;
+  gap: 0.75rem;
+}
+
+.expense-item {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 1rem;
+  border-radius: 18px;
+  background: #f8fbfa;
+  border: 1px solid #e0ece8;
+}
+
+.expense-item h4,
+.expense-item p {
+  margin: 0;
+}
+
+.expense-item p {
+  color: #60707d;
+  font-size: 0.95rem;
+}
+
+.empty-state,
+.filter-panel {
+  text-align: center;
+}
+
+.error-text {
+  color: #b42318;
+  margin: 0;
+}
+
+.dashboard-error {
+  margin-bottom: 1rem;
+}
+
+@media (max-width: 820px) {
+  .stats-grid,
+  .dashboard-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .hero {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}
